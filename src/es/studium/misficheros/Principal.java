@@ -5,7 +5,7 @@ import javax.swing.SwingUtilities;
 public final class Principal {
 
     public static void main(String[] args) {
-        // Swing debe crearse en su propio hilo (Event Dispatch Thread)
+        // Swing debe crearse en su propio hilo (EDT)
         SwingUtilities.invokeLater(() -> {
             Modelo modelo = new Modelo();
             Vista vista = new Vista();
